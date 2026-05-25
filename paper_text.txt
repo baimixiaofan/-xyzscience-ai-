@@ -1,0 +1,10 @@
+Your Paper Title Here
+
+This is a placeholder. Replace the entire content of this file with your own paper, then run the script.
+
+The script reads this file, splits it by paragraphs, and submits each paragraph to xyzscience.com/rewrite to reduce AI detection rate.
+
+Make sure:
+1. Each paragraph starts on a new line
+2. The total content doesn't exceed your daily rewrite quota
+3. You review the output afterward for any errors introduced by the rewrite
