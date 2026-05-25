@@ -1,0 +1,5 @@
+node_modules/
+browser-profile/
+playwright-edge-data/
+rewrite_results.txt
+*.docx

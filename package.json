@@ -1,0 +1,15 @@
+{
+  "name": "ai-paper-rewriter",
+  "version": "1.0.0",
+  "description": "Automatically rewrite papers through xyzscience.com/rewrite to reduce AI detection rate",
+  "main": "rewrite_ppt.js",
+  "scripts": {
+    "start": "node rewrite_ppt.js"
+  },
+  "keywords": ["paper", "rewrite", "ai-detection", "academic"],
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paper_input": "paper_text.txt",
+  "output_txt": "rewrite_results.txt",
+  "output_docx": "",
+  "site_url": "https://www.xyzscience.com/rewrite",
+  "max_chars_per_segment": 450,
+  "wait_timeout_seconds": 180,
+  "headless": false
+}
