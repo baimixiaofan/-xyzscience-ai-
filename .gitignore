@@ -1,5 +1,6 @@
 node_modules/
 browser-profile/
 playwright-edge-data/
+paper_text.txt
 rewrite_results.txt
 *.docx

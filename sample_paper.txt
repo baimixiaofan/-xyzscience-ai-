@@ -1,0 +1,3 @@
+Your Paper Title Here
+This is a sample paper. Replace this file with your own paper content.
+The script will read paper_text.txt (not this file) — rename or copy your paper to paper_text.txt before running.
